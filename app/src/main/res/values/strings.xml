@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Belajar Membaca Anak</string>
+    <string name="judul_utama">Belajar Membaca Anak</string>
+    <string name="subjudul_utama">Ayo belajar huruf A sampai Z dengan suara! 🎈</string>
+    <string name="btn_belajar_huruf">Belajar Huruf</string>
+    <string name="btn_belajar_suku_kata">Belajar Mengeja</string>
+    <string name="btn_kuis_huruf">Kuis Huruf</string>
+    <string name="btn_tentang">Tentang Aplikasi</string>
+
+    <string name="judul_belajar">Yuk, Tekan Hurufnya!</string>
+    <string name="judul_suku_kata">Yuk, Baca Suku Kata!</string>
+    <string name="judul_kuis">Huruf apakah ini?</string>
+    <string name="teks_skor">Skor: %1$d / %2$d</string>
+    <string name="btn_dengarkan">Dengarkan Lagi</string>
+    <string name="btn_mulai_lagi">Mulai Lagi</string>
+    <string name="btn_kembali">Kembali</string>
+    <string name="kuis_selesai_judul">Kuis Selesai! 🎉</string>
+
+    <string name="tentang_isi">Aplikasi "Belajar Membaca Anak" dibuat untuk membantu
+        anak usia 4-7 tahun mengenal dan belajar membaca huruf alfabet A-Z
+        dengan cara yang menyenangkan, melalui suara, gambar, dan warna-warni
+        yang ceria.\n\n BAGUS RIZQI DARMAWAN.</string>
+</resources>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_app"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnKembaliKuis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:text="@string/btn_kembali"
+            android:textColor="@color/teks_gelap" />
+
+        <TextView
+            android:id="@+id/tvSkor"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:textColor="@color/teks_gelap"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            tools:text="Skor: 0 / 0"
+            xmlns:tools="http://schemas.android.com/tools" />
+    </LinearLayout>
+
+    <!-- Pertanyaan -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/judul_kuis"
+        android:textColor="@color/teks_gelap"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnDengarkanKuis"
+        android:layout_width="220dp"
+        android:layout_height="52dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/biru_sedang"
+        android:text="@string/btn_dengarkan"
+        android:textColor="@color/putih"
+        android:textSize="16sp" />
+
+    <!-- Kartu gambar/emoji soal -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/kuning"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <TextView
+            android:id="@+id/tvSoalEmoji"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="🍎"
+            android:textSize="80sp" />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvSoalNamaBenda"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="Apel"
+        android:textColor="@color/teks_gelap"
+        android:textSize="16sp" />
+
+    <!-- Pilihan jawaban A B C D, 2x2 grid -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnJawaban1"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tombol_jawaban"
+                android:text="A"
+                android:textColor="@color/putih"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btnJawaban2"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tombol_jawaban"
+                android:text="B"
+                android:textColor="@color/putih"
+                android:textSize="20sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnJawaban3"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tombol_jawaban"
+                android:text="C"
+                android:textColor="@color/putih"
+                android:textSize="20sp" />
+
+            <Button
+                android:id="@+id/btnJawaban4"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_margin="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_tombol_jawaban"
+                android:text="D"
+                android:textColor="@color/putih"
+                android:textSize="20sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

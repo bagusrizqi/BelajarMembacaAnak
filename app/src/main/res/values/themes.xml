@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.BelajarMembaca" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/biru_muda</item>
+        <item name="colorPrimaryVariant">@color/biru_muda</item>
+        <item name="colorOnPrimary">@color/putih</item>
+        <item name="colorSecondary">@color/oranye</item>
+        <item name="colorOnSecondary">@color/putih</item>
+        <item name="android:statusBarColor">@color/biru_muda</item>
+        <item name="android:windowBackground">@color/background_app</item>
+    </style>
+</resources>

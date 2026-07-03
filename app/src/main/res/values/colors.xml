@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna utama tema ceria untuk anak-anak -->
+    <color name="biru_tua">#31456A</color>
+    <color name="biru_sedang">#42A5F5</color>
+    <color name="biru_muda">#4FC3F7</color>
+    <color name="biru_sangat_muda">#B3E5FC</color>
+    <color name="kuning">#FFD54F</color>
+    <color name="hijau_muda">#66BB6A</color>
+    <color name="oranye">#FF9800</color>
+    <color name="merah_muda">#F06292</color>
+    <color name="ungu_muda">#AB47BC</color>
+
+    <color name="putih">#FFFFFF</color>
+    <color name="teks_gelap">#39424E</color>
+    <color name="background_app">#FFF8E7</color>
+    <color name="benar">#43A047</color>
+    <color name="salah">#EF5350</color>
+
+    <!-- Daftar warna kartu huruf, akan dirotasi untuk A-Z -->
+    <color name="card_color_1">#42A5F5</color>
+    <color name="card_color_2">#FFB74D</color>
+    <color name="card_color_3">#66BB6A</color>
+    <color name="card_color_4">#F06292</color>
+    <color name="card_color_5">#AB47BC</color>
+    <color name="card_color_6">#26C6DA</color>
+</resources>
